@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Vercel
+.vercel
+
+# Ambiente
+.env
+.env.local
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+.next/
+out/node_modules/ 
+.env 
+node_modules/ 
+.vercel 
