@@ -66,7 +66,7 @@ const Projects = () => {
         {/* CTA */}
         <div style={{ marginTop: '3rem', textAlign: 'center' }}>
           <p>Precisa resolver um problema parecido?</p>
-          <a href="https://wa.me/seunumero" className="btn btn-primary">
+          <a href="https://wa.me/+5511983793564" className="btn btn-primary">
             Falar comigo
           </a>
         </div>
